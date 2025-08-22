@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthy Mommy – Fresh Microgreens & Sprouts</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f8fff8; color:#333; }
+    header { background:#2e7d32; color:white; text-align:center; padding:2rem; }
+    header h1 { margin:0; font-size:2.5rem; }
+    section { padding:2rem; max-width:1000px; margin:auto; }
+    h2 { color:#2e7d32; }
+    .products { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:1rem; }
+    .card { background:white; padding:1rem; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1); text-align:center; }
+    .card img { max-width:100%; border-radius:10px; }
+    footer { background:#2e7d32; color:white; text-align:center; padding:1rem; }
+    button, a.order-btn { background:#388e3c; color:white; padding:0.7rem 1.2rem; border:none; border-radius:6px; cursor:pointer; text-decoration:none; display:inline-block; margin-top:10px; }
+    button:hover, a.order-btn:hover { background:#1b5e20; }
+    form { display:flex; flex-direction:column; gap:10px; max-width:400px; margin:auto; }
+    input, select, textarea { padding:10px; border:1px solid #ccc; border-radius:6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌱 Healthy Mommy</h1>
+    <p>Fresh Microgreens & Sprouts – Grown in Texas</p>
+    <button onclick="document.getElementById('contact').scrollIntoView()">Order Now</button>
+  </header>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At <b>Healthy Mommy</b>, we grow fresh, chemical-free microgreens and sprouts right here in Texas. 
+    Packed with nutrients, our greens are harvested to order and delivered directly to your doorstep for maximum freshness. 
+    We specialize in <b>mung bean, fenugreek, quinoa sprouts, and a variety of microgreens</b>.</p>
+  </section>
+
+  <section id="products">
+    <h2>Our Products – $15 per 100g</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1623261868942-3b19a27c278e?auto=format&fit=crop&w=800&q=80" alt="Sprouts Salad">
+        <h3>Mung Bean Sprouts</h3>
+        <p>Crunchy, protein-rich & perfect for stir-fries and salads.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1615486364363-8c3ecf12a66d?auto=format&fit=crop&w=800&q=80" alt="Fenugreek Sprouts">
+        <h3>Fenugreek Sprouts</h3>
+        <p>Detoxifying, good for digestion, slightly bitter & very healthy.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1615485737770-b6d6db6bbfd3?auto=format&fit=crop&w=800&q=80" alt="Quinoa Sprouts">
+        <h3>Quinoa Sprouts</h3>
+        <p>Gluten-free, rich in protein & fiber, great for bowls & soups.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1615193219078-f33a7cdc71c8?auto=format&fit=crop&w=800&q=80" alt="Microgreens Salad">
+        <h3>Microgreens Mix</h3>
+        <p>Sunflower, radish & pea shoots – a nutritious boost for any meal.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="recipes">
+    <h2>Recipe Ideas</h2>
+    <ul>
+      <li>🥗 Sprout Salad with lemon & olive oil dressing</li>
+      <li>🥪 Whole-grain sandwich topped with sunflower microgreens</li>
+      <li>🍲 Quinoa sprout soup with herbs</li>
+      <li>🥢 Asian-style stir fry with mung bean sprouts</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact & Orders</h2>
+    <p>Email us at <a href="mailto:info@healthymommy.com">info@healthymommy.com</a></p>
+    <p>Follow us on Instagram: <a href="#">@HealthyMommyGreens</a></p>
+
+    <!-- WhatsApp Order Button -->
+    <div style="margin-top:20px; text-align:center;">
+      <a href="https://wa.me/+918332880540?text=Hello%20Healthy%20Mommy!%20I%20want%20to%20order%20fresh%20microgreens%20and%20sprouts." 
+         target="_blank" class="order-btn">
+        📲 Order via WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Healthy Mommy | Fresh. Local. Healthy.</p>
+  </footer>
+</body>
+</html>
